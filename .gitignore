@@ -1,0 +1,9 @@
+# Raw data (large files — download from NHS England instead, see README)
+*.csv
+!results/*.csv
+
+*.numbers
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
