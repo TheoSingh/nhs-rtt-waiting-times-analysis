@@ -52,11 +52,11 @@ https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/r
 
 The raw monthly extract is a large file (~80MB+) and is not stored in this repository — download it directly from the link above (look for the "Provider" incomplete pathway extract for March 2026) if you want to reproduce the analysis from scratch.
 
-## Tools used
 
+## Tools used
 - **Numbers** (pivot tables, initial exploration)
 - **DB Browser for SQLite** (SQL validation)
-- **Python / pandas** (reproducing and packaging the summary outputs in this repo)
+- **Python / Pandas / Matplotlib / Jupyter Notebook** (reproducing analysis, data visualisation, and packaging outputs)
 
 ## About
 
